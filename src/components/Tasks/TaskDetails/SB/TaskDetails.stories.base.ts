@@ -5,7 +5,7 @@ import SbSingletonTaskSharingDialogDecorator from '$components/singletons/dialog
 import {
   MockTaskAssignment,
   MockTaskSharedWith
-} from '$services/Task/TaskMap/TaskMap.service.mock';
+} from '$services/Task/TaskMap/TaskMap.service.mock.types';
 import { createEnumArgType } from '$storybook/storybookUtil';
 import SBTaskDetailsExample from './SBTaskDetailsExample.svelte';
 

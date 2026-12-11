@@ -7,9 +7,9 @@ import MockAPIBackend from './MockAPIBackend';
 import MockData from './MockData';
 import TestUsers from './TestUsers';
 
-const logger = createLogger('TestSetup');
-
 export default class TestSetup {
+  static readonly #log = createLogger('TestSetup.ts');
+
   /**
    * Sets up global mocks for tests.
    *
@@ -29,7 +29,7 @@ export default class TestSetup {
     });
 
     spyOnFn(WebSocketService, 'connect').mockImplementation(() => {
-      logger.debug('Mocked WebSocketService.connect called');
+      TestSetup.#log.debug('Mocked WebSocketService.connect called');
     });
 
     // Set a mock access token so the app thinks we're logged in

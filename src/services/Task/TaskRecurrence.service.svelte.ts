@@ -18,8 +18,6 @@ import { createLogger } from '$util/logging/logger';
 import type { UpsertManyInfo } from '../DocumentMapStoreService/types';
 import TaskOperationsService from './TaskOperations.service.svelte';
 
-type TaskRecurrenceSubMap = { [taskId: string]: Unsubscriber | undefined };
-
 /**
  * A service for handling logic related to recurrence on tasks.
  */
@@ -30,7 +28,7 @@ export default class TaskRecurrenceService {
    * The map of task IDs to the their associated unsubscriber. The unsubscriber
    * comes from subscribing to the {@link timeMinute} store.
    */
-  static #taskRecurrenceSubMap: TaskRecurrenceSubMap = {};
+  static #taskRecurrenceSubMap: Record<string, Unsubscriber | undefined> = {};
 
   /**
    * Creates an example of what would happen to a task if the recurrence

@@ -126,8 +126,8 @@ importers:
         specifier: ^2.4.10
         version: 2.4.10
       '@aneuhold/eslint-config':
-        specifier: ^3.0.3
-        version: 3.0.3(@angular/cli@21.0.3(@types/node@26.2.0)(supports-color@7.2.0))(eslint@10.8.1(jiti@2.7.0))(prettier@3.9.6)(supports-color@7.2.0)(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@6.0.3)
+        specifier: ^3.1.0
+        version: 3.1.0(@angular/cli@21.0.3(@types/node@26.2.0)(supports-color@7.2.0))(eslint@10.8.1(jiti@2.7.0))(prettier@3.9.6)(supports-color@7.2.0)(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@6.0.3)
       '@aneuhold/local-npm-registry':
         specifier: ^1.0.3
         version: 1.0.3(encoding@0.1.13)(supports-color@7.2.0)(typanion@3.14.0)
@@ -379,8 +379,8 @@ packages:
   '@aneuhold/core-ts-lib@2.4.10':
     resolution: {integrity: sha512-An2DRCDvce3QbC08vm8GsCRUKnrh7klHWZQ8DzxEDQdWZJ614TidfEpK+en0kg0tgPirlKe2L+YJKBwPl6Xtkg==}
 
-  '@aneuhold/eslint-config@3.0.3':
-    resolution: {integrity: sha512-jfjaXO5iC4VZGDtCKTBm1hHf6dn2nNeqa+aHe6o7sUo81+tQXnIlv65S3PScGwh2VIDCAaj8ACpPO11vu/sLLQ==}
+  '@aneuhold/eslint-config@3.1.0':
+    resolution: {integrity: sha512-RJ0BnMnyIfVgVqcNrJVG7rh3SGiRftTbrLpY2FnhNZHfG8SdIgcoD/6EuJBy5MKUSfONVF9LYoed3FcBYt93XQ==}
     peerDependencies:
       eslint: '>= 10.2.1'
       prettier: '>= 3.8.3'
@@ -6645,7 +6645,7 @@ snapshots:
 
   '@aneuhold/core-ts-lib@2.4.10': {}
 
-  '@aneuhold/eslint-config@3.0.3(@angular/cli@21.0.3(@types/node@26.2.0)(supports-color@7.2.0))(eslint@10.8.1(jiti@2.7.0))(prettier@3.9.6)(supports-color@7.2.0)(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@6.0.3)':
+  '@aneuhold/eslint-config@3.1.0(@angular/cli@21.0.3(@types/node@26.2.0)(supports-color@7.2.0))(eslint@10.8.1(jiti@2.7.0))(prettier@3.9.6)(supports-color@7.2.0)(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.8.1(jiti@2.7.0))
       '@next/eslint-plugin-next': 16.3.1(eslint@10.8.1(jiti@2.7.0))
@@ -10173,7 +10173,7 @@ snapshots:
   eslint-plugin-svelte@3.23.0(eslint@10.8.1(jiti@2.7.0))(svelte@5.56.9(@typescript-eslint/types@8.67.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.8.1(jiti@2.7.0))
-      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/sourcemap-codec': 1.6.0
       eslint: 10.8.1(jiti@2.7.0)
       esutils: 2.0.3
       globals: 16.5.0
@@ -11331,7 +11331,7 @@ snapshots:
 
   magic-string@0.30.19:
     dependencies:
-      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/sourcemap-codec': 1.6.0
 
   magic-string@0.30.21:
     dependencies:

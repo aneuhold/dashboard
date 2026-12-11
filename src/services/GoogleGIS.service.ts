@@ -9,27 +9,6 @@ class GoogleGISService {
   #loadPromise: Promise<typeof google.accounts> | undefined;
 
   /**
-   * Lazily loads the Google Identity Services SDK and returns the
-   * `google.accounts` API.
-   */
-  #load(): Promise<typeof google.accounts> {
-    if (this.#loadPromise) {
-      return this.#loadPromise;
-    }
-
-    this.#loadPromise = new Promise((resolve, reject) => {
-      const script = document.createElement('script');
-      script.src = 'https://accounts.google.com/gsi/client';
-      script.async = true;
-      script.onload = () => resolve(google.accounts);
-      script.onerror = () => reject(new Error('Failed to load Google Identity Services'));
-      document.head.appendChild(script);
-    });
-
-    return this.#loadPromise;
-  }
-
-  /**
    * Initializes Google Sign-In and renders the branded button into the
    * given container element.
    *
@@ -63,6 +42,27 @@ class GoogleGISService {
     } catch {
       // Google GIS may not be loaded if user didn't use Google sign-in
     }
+  }
+
+  /**
+   * Lazily loads the Google Identity Services SDK and returns the
+   * `google.accounts` API.
+   */
+  #load(): Promise<typeof google.accounts> {
+    if (this.#loadPromise) {
+      return this.#loadPromise;
+    }
+
+    this.#loadPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://accounts.google.com/gsi/client';
+      script.async = true;
+      script.onload = () => resolve(google.accounts);
+      script.onerror = () => reject(new Error('Failed to load Google Identity Services'));
+      document.head.appendChild(script);
+    });
+
+    return this.#loadPromise;
   }
 }
 

@@ -8,7 +8,8 @@
   import LinkList from '$components/LinkList.svelte';
   import type { LinkInfo } from '$components/LinkListItem.svelte';
   import PageTitle from '$components/PageTitle.svelte';
-  import { TR, translations } from '$stores/local/translations';
+  import { translations } from '$stores/local/translations';
+  import TR from '$util/TR';
   import { financePageInfo } from './pageInfo';
 
   // Reactive translation object that updates when translations change

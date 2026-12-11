@@ -16,7 +16,8 @@ import {
   type MockInstance,
   vi
 } from 'vitest';
-import apiActivityService, { ApiActivityState } from '$services/ApiActivity.service.svelte';
+import apiActivityService from '$services/ApiActivity.service.svelte';
+import { ApiActivityState } from '$services/ApiActivity.service.types';
 import MockAPIBackend from '$testUtils/MockAPIBackend';
 import LocalData from '$util/LocalData/LocalData';
 import dashboardAPIQueueService from './DashboardAPIQueue.service';
