@@ -3,7 +3,7 @@
   import {
     MockTaskAssignment,
     MockTaskSharedWith
-  } from '$services/Task/TaskMap/TaskMap.service.mock';
+  } from '$services/Task/TaskMap/TaskMap.service.mock.types';
   import sbTaskDetailsMeta from './TaskDetails.stories.base';
 
   const { Story } = defineMeta({

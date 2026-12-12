@@ -36,7 +36,7 @@
     "@aneuhold/core-ts-api-lib": "^4.0.1",
     "@aneuhold/core-ts-db-lib": "^5.0.16",
     "@aneuhold/core-ts-lib": "^2.4.10",
-    "@aneuhold/eslint-config": "^3.0.3",
+    "@aneuhold/eslint-config": "^3.1.0",
     "@aneuhold/local-npm-registry": "^1.0.3",
     "@aneuhold/robot-instructions": "^0.4.1",
     "@fontsource/fira-mono": "^5.3.0",

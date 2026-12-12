@@ -1,6 +1,6 @@
 <script module lang="ts">
   import { defineMeta } from '@storybook/addon-svelte-csf';
-  import { MockTaskSharedWith } from '$services/Task/TaskMap/TaskMap.service.mock';
+  import { MockTaskSharedWith } from '$services/Task/TaskMap/TaskMap.service.mock.types';
   import sbTaskDetailsMeta from './TaskDetails.stories.base';
 
   const { Story } = defineMeta({

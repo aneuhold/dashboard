@@ -7,7 +7,7 @@
     MockTaskDescription,
     MockTaskSharedWith,
     MockTaskSubTasks
-  } from '$services/Task/TaskMap/TaskMap.service.mock';
+  } from '$services/Task/TaskMap/TaskMap.service.mock.types';
   import { userConfig } from '$stores/local/userConfig/userConfig';
   import MockData from '$testUtils/MockData';
   import TaskList from '../TaskList.svelte';

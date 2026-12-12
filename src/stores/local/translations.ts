@@ -29,37 +29,7 @@ function createTranslationsStore() {
   };
 }
 
-export const translations = createTranslationsStore();
-
 /**
- * A class that can be used to translate keys from the translations store.
- *
- * To use this class, import it into your component and instantiate it with
- * the translations store:
- *
- * ```ts
- * import { translations, TR } from '../stores/translations';
- *
- * $: tr = new TR($translations);
- * ```
- *
- * If you want to use the `key` method in the TypeScript as well, not just in
- * the markup, it needs to be declared first, because Svelte runs reactive
- * declarations last before processing the markup. For example:
- *
- * ```ts
- * let tr = new TR($translations);
- * $: tr = new TR($translations);
- * ```
+ * The store for the translations used across the app.
  */
-export class TR {
-  constructor(private translations: Translations) {}
-
-  key(keyName: string) {
-    try {
-      return this.translations[keyName].value;
-    } catch {
-      return `###${keyName}###`;
-    }
-  }
-}
+export const translations = createTranslationsStore();

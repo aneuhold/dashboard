@@ -36,19 +36,6 @@ export default class LocalData {
     nonogramKatanaUpgradeMap: `${this.#PREFIX}nonogramKatanaUpgradeMap`
   };
 
-  static #storeValue(key: string, value: string) {
-    if (this.#localStorageAvailable) {
-      window.localStorage.setItem(key, value);
-    }
-  }
-
-  static #getValue(key: string) {
-    if (this.#localStorageAvailable) {
-      return window.localStorage.getItem(key);
-    }
-    return '';
-  }
-
   static set password(newPassword: string) {
     this.#storeValue(LocalData.#storedKeyNames.password, newPassword);
   }
@@ -187,6 +174,19 @@ export default class LocalData {
       return [];
     }
     return result;
+  }
+
+  static #storeValue(key: string, value: string) {
+    if (this.#localStorageAvailable) {
+      window.localStorage.setItem(key, value);
+    }
+  }
+
+  static #getValue(key: string) {
+    if (this.#localStorageAvailable) {
+      return window.localStorage.getItem(key);
+    }
+    return '';
   }
 
   /**

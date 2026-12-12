@@ -6,7 +6,7 @@
     MockTaskDescription,
     MockTaskSharedWith,
     MockTaskSubTasks
-  } from '$services/Task/TaskMap/TaskMap.service.mock';
+  } from '$services/Task/TaskMap/TaskMap.service.mock.types';
 
   const { Story } = defineMeta({
     ...sbTaskListMetaBase,

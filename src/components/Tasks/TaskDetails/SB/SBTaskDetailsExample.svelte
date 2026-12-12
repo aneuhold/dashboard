@@ -4,7 +4,7 @@
   import {
     MockTaskAssignment,
     MockTaskSharedWith
-  } from '$services/Task/TaskMap/TaskMap.service.mock';
+  } from '$services/Task/TaskMap/TaskMap.service.mock.types';
   import MockData from '$testUtils/MockData';
   import TaskDetails from '../TaskDetails.svelte';
 
